@@ -2,7 +2,7 @@ import torch
 from torch import nn
 from d2l import torch as d2l
 # 加载数据
-batch_size, num_steps, device = 32, 35, d2l.try_gpu()
+batch_size, num_steps, device = 32, 35, d2l.try_gpu() 
 train_iter, vocab = d2l.load_data_time_machine(batch_size, num_steps)
 # 通过设置“bidirective=True”来定义双向LSTM模型
 vocab_size, num_hiddens, num_layers = len(vocab), 256, 2
