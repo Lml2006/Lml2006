@@ -1,7 +1,7 @@
 import os
 import torch
 from d2l import torch as d2l
-#@save
+#@save 
 d2l.DATA_HUB['fra-eng'] = (d2l.DATA_URL + 'fra-eng.zip',
                            '94646ad1522d915e7b0f9296181140edcf86a4f5')
 #@save
