@@ -3,7 +3,7 @@ import math
 import torch
 from torch import nn
 from d2l import torch as d2l 
-#@save
+#@save 
 class Seq2SeqEncoder(d2l.Encoder):
     """用于序列到序列学习的循环神经网络编码器"""
     def __init__(self, vocab_size, embed_size, num_hiddens, num_layers,
