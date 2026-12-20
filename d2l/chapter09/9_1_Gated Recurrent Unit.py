@@ -7,7 +7,7 @@ def get_params(vocab_size, num_hiddens, device):
     num_inputs = num_outputs = vocab_size 
     def normal(shape):
         return torch.randn(size=shape, device=device)*0.01
-    def three():
+    def three(): 
         return (normal((num_inputs, num_hiddens)),
                 normal((num_hiddens, num_hiddens)),
                 torch.zeros(num_hiddens, device=device))
